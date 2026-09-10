@@ -1,0 +1,1 @@
+*Agent Skills Best Practices Wiki* · [Home](README.md) · [1](1-Description-Trigger.md) · [2](2-Build-from-Real-Expertise.md) · [3](3-Spend-Context-Wisely.md) · [4](4-Deterministic-Scripts.md) · [5](5-Vet-Before-Running.md)
